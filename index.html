@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova — Clean Landing Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top progress bar -->
+  <div class="progress" id="progress"></div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <nav class="nav">
+      <a class="logo" href="#top">NOVA<span>.</span></a>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#stats">Stats</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="mode-btn" id="modeBtn" aria-label="Toggle theme">
+            🌙
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main class="main">
+    <section class="hero">
+      <div class="hero-left">
+        <p class="badge">Modern • Clean • Responsive</p>
+        <h1>
+          Build a professional website<br />
+          with <span class="accent">HTML + CSS + JS</span>
+        </h1>
+        <p class="sub">
+          A ready-to-upload GitHub project: smooth scrolling, theme toggle, animated counters,
+          and a polished UI.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#work">See Projects</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+        </div>
+
+        <div class="hero-mini">
+          <div class="mini-card">
+            <div class="mini-dot"></div>
+            <div>
+              <p class="mini-title">Fast UI</p>
+              <p class="mini-text">Lightweight & smooth.</p>
+            </div>
+          </div>
+          <div class="mini-card">
+            <div class="mini-dot"></div>
+            <div>
+              <p class="mini-title">Easy Deploy</p>
+              <p class="mini-text">GitHub Pages ready.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="glass-card">
+          <p class="glass-title">Quick Preview</p>
+          <div class="preview">
+            <div class="preview-line w80"></div>
+            <div class="preview-line w60"></div>
+            <div class="preview-line w90"></div>
+            <div class="preview-line w55"></div>
+            <div class="preview-chip-row">
+              <span class="chip">Responsive</span>
+              <span class="chip">Animations</span>
+              <span class="chip">Dark Mode</span>
+            </div>
+          </div>
+          <button class="btn small" id="openModal">Open Contact Popup</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="section-head">
+        <h2>Features</h2>
+        <p>Small details that make it look professional.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card reveal">
+          <h3>Sticky Navbar</h3>
+          <p>Navigation stays visible and looks clean while scrolling.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Theme Toggle</h3>
+          <p>Switch between dark/light mode with one click.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Scroll Animations</h3>
+          <p>Elements smoothly appear as you scroll for a premium feel.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Animated Counters</h3>
+          <p>Stats count up when they enter the screen.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="section" id="work">
+      <div class="section-head">
+        <h2>Work</h2>
+        <p>Add your real projects here later.</p>
+      </div>
+
+      <div class="grid work-grid">
+        <a class="work-card reveal" href="#" aria-label="Project 1">
+          <div class="work-thumb"></div>
+          <div class="work-body">
+            <h3>Project One</h3>
+            <p>Short description of what you built.</p>
+          </div>
+        </a>
+        <a class="work-card reveal" href="#" aria-label="Project 2">
+          <div class="work-thumb"></div>
+          <div class="work-body">
+            <h3>Project Two</h3>
+            <p>Short description of what you built.</p>
+          </div>
+        </a>
+        <a class="work-card reveal" href="#" aria-label="Project 3">
+          <div class="work-thumb"></div>
+          <div class="work-body">
+            <h3>Project Three</h3>
+            <p>Short description of what you built.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section" id="stats">
+      <div class="section-head">
+        <h2>Stats</h2>
+        <p>These animate when you scroll here.</p>
+      </div>
+
+      <div class="grid stats-grid">
+        <div class="stat card reveal">
+          <p class="stat-num" data-target="12">0</p>
+          <p class="stat-label">Projects</p>
+        </div>
+        <div class="stat card reveal">
+          <p class="stat-num" data-target="48">0</p>
+          <p class="stat-label">Design Ideas</p>
+        </div>
+        <div class="stat card reveal">
+          <p class="stat-num" data-target="100">0</p>
+          <p class="stat-label">Focus</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="section-head">
+        <h2>Contact</h2>
+        <p>This is front-end only. You can connect it to a backend later.</p>
+      </div>
+
+      <form class="form card reveal" id="contactForm">
+        <div class="row">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@email.com" required />
+          </label>
+        </div>
+        <label>
+          Message
+          <textarea name="message" rows="5" placeholder="Write something..." required></textarea>
+        </label>
+        <button class="btn primary" type="submit">Send Message</button>
+        <p class="form-hint" id="formHint"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- Scroll to top -->
+  <button class="to-top" id="toTop" aria-label="Scroll to top">↑</button>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-label="Contact modal">
+      <button class="modal-close" id="closeModal" aria-label="Close popup">✕</button>
+      <h3>Contact Popup</h3>
+      <p class="muted">This is a simple popup you can customize.</p>
+      <div class="modal-actions">
+        <a class="btn primary" href="#contact" id="goToContact">Go to Contact</a>
+        <button class="btn ghost" id="justClose">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Nova. Built with HTML, CSS & JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
